@@ -1,0 +1,4 @@
+baseURL = 'https://www.delnortemesh.org/'
+languageCode = 'en-us'
+title = 'Del Norte Mesh'
+theme = 'ananke'
